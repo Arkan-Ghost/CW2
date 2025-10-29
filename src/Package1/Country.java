@@ -16,6 +16,7 @@ public class Country {
     public Country(double population) {
         if (population < 0) {
             this.population = 0;
+            System.out.println("Attention: Population négative convertie à 0");
         } else {
             this.population = population;
         }
