@@ -14,7 +14,11 @@ public class Country {
     }
 
     public Country(double population) {
-        this.population = population;
+        if (population < 0) {
+            this.population = 0;
+        } else {
+            this.population = population;
+        }
     }
 
     public int getCountryCode() {
