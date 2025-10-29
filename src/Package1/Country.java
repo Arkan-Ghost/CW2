@@ -5,10 +5,12 @@ public class Country {
     private int countryCode;
     private String countryName;
     private double population;
+    private String capital;
 
     {
         countryCode = counter++;
         countryName = "Zambia";
+        capital = "Lusaka";
     }
 
     public Country(double population) {
