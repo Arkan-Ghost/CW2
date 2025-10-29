@@ -9,18 +9,18 @@ public class Main {
 
         System.out.println("Result 1 -> Year: " + c1.getCountryCode() +
                 ", Country Name: " + c1.getCountryName() +
-                ", Population: " + c1.getPopulation());
+                ", Population: " + c1.getPopulation() + ", Capital: " + c1.getCapital());
 
         System.out.println("Result 2 -> Year: " + c2.getCountryCode() +
                 ", Country Name: " + c2.getCountryName() +
-                ", Population: " + c2.getPopulation());
+                ", Population: " + c2.getPopulation() + ", Capital: " + c1.getCapital());
 
         System.out.println("Result 3 -> Year: " + c3.getCountryCode() +
                 ", Country Name: " + c3.getCountryName() +
-                ", Population: " + c3.getPopulation());
+                ", Population: " + c3.getPopulation() + ", Capital: " + c1.getCapital());
 
         System.out.println("Result 4 -> Year: " + c4.getCountryCode() +
                 ", Country Name: " + c4.getCountryName() +
-                ", Population: " + c4.getPopulation());
+                ", Population: " + c4.getPopulation() + ", Capital: " + c1.getCapital());
     }
 }

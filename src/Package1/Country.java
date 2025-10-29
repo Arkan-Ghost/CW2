@@ -26,4 +26,7 @@ public class Country {
     public double getPopulation() {
         return population;
     }
+    public String getCapital() {
+        return capital;
+    }
 }
